@@ -1,0 +1,91 @@
+# Cuevas de San Marcos (Málaga) para BeamNG.drive
+
+![Cuevas de San Marcos al atardecer, con la iglesia y la sierra](img/portada.jpg)
+
+**El pueblo, la sierra y la presa de Iznájar, para conducirlos.** El mapa es gratis; hace falta tener el juego.
+
+### [Descargar la última versión](../../releases/latest)
+
+[Comprar el juego en Steam](https://store.steampowered.com/app/284160/BeamNGdrive/) · [Cómo se instala](#cómo-se-instala) · [Cambios de cada versión](CHANGELOG.md) · [Hacer el mapa de tu pueblo](HACER_OTRO_PUEBLO.md)
+
+| | |
+|---|---|
+| ![Presa de Iznájar](img/presa.jpg) | ![Carretera entre la sierra y la presa](img/carretera.jpg) |
+| ![Iglesia de San Marcos](img/iglesia.jpg) | ![Coronación de la presa](img/coronacion.jpg) |
+| ![Plazoleta en Navidad](img/plaza.jpg) | ![Pista de tierra de la sierra](img/tierra.jpg) |
+
+*Son capturas del juego, sin retocar.*
+
+## Qué trae
+
+- **5 x 5 km**: el pueblo entero, la carretera del pantano, la presa, el túnel y las pistas de la sierra.
+- **Relieve real**, medido con láser desde el aire, con las cuestas y los muros en su sitio.
+- **Más de 140.000 árboles**, casi todos donde están de verdad.
+- **Unas 470 construcciones hechas a medida** y otras 2.000 con una fachada parecida a la real.
+- **18 puntos de salida**: el centro, la iglesia, el Coliseum, la presa, la sierra...
+- **Cinco carreras contrarreloj**, con tabla de mejores tiempos.
+- **Coches aparcados y tráfico**, que se ponen o se quitan.
+
+![El pueblo entero con la última luz](img/atardecer.jpg)
+
+## Cómo se instala
+
+Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41.
+
+1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
+2. Con el juego cerrado, pulsa `Windows + R`, pega esto y dale a Intro:
+   ```
+   %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods
+   ```
+3. Copia el zip en esa carpeta.
+4. Abre el juego, entra en **Conducción libre** y elige **Cuevas de San Marcos**.
+
+El mapa tarda en cargar alrededor de minuto y medio, según el ordenador. Es normal.
+
+**Para actualizar**, copia el zip nuevo encima del viejo. No dejes dos versiones a la vez en la carpeta.
+
+**Para quitarlo**, borra el zip.
+
+### Si algo no va
+
+- **No sale el mapa:** mira que el zip esté tal cual en `mods`, sin descomprimir, y que en el gestor de mods del juego esté activado.
+- **Se ve algo raro después de actualizar:** con el juego cerrado, borra la carpeta `temp`, que está al lado de `mods`. El juego la vuelve a crear.
+- **Va lento:** quita los coches aparcados y el tráfico, y baja los gráficos.
+
+## Opciones y carreras
+
+- **Coches aparcados** (de serie, sí) y **Tráfico del pueblo** (de serie, no): se eligen en la pantalla de Conducción libre, antes de cargar el mapa.
+- **Carreras:** abre el mapa grande con la tecla `M`.
+  - De la presa al cementerio
+  - Del pueblo a la presa
+  - De la piscina a la sierra
+  - Vuelta al pueblo
+  - De la Yeguada al mirador y a la presa
+- **Mejores tiempos:** en el menú radial, en «Cuevas: opciones y tiempos».
+
+## ¿Has visto un fallo?
+
+Abre un aviso en la pestaña **Issues** diciendo la calle y qué está mal. Si mandas una foto, que la hayas hecho tú y que no salgan caras ni matrículas.
+
+Si sale tu casa o tu negocio y quieres que se cambie o se quite, escríbeme a [ambrbruma@gmail.com](mailto:ambrbruma@gmail.com).
+
+## Datos y créditos
+
+El mapa se apoya en datos abiertos del IGN, el Catastro y OpenStreetMap, y parte de MapNG. Los detalles y las licencias están en [CREDITOS.md](CREDITOS.md).
+
+## Licencia
+
+El trabajo propio de este mapa es abierto: puedes usarlo, cambiarlo y compartirlo **si mencionas al autor**.
+
+- Mapa, modelos, textos e imágenes: [CC BY 4.0](LICENSE).
+- Código (Lua): [MIT](LICENCIA_CODIGO.txt).
+
+Para mencionarlo basta con esto:
+
+> Basado en «Cuevas de San Marcos para BeamNG.drive», de AmbroxMr (https://github.com/AmbroxMr/cuevas-de-san-marcos-beamng), CC BY 4.0. Indica también si has hecho cambios.
+
+La licencia cubre solo la parte propia. Los datos de otros, las piezas de BeamNG y las marcas siguen con sus condiciones: mira los [créditos](CREDITOS.md) antes de reutilizar.
+
+Es un proyecto personal de [AmbroxMr](https://github.com/AmbroxMr), hecho por afición. No es de ninguna empresa ni organización, y no tiene relación con BeamNG GmbH, con el Ayuntamiento ni con los negocios que aparecen; sus nombres y marcas son de sus dueños.
+
+**¿Eres dueño de un negocio que sale en el mapa y quieres que quite su nombre?** Escríbeme a [ambrbruma@gmail.com](mailto:ambrbruma@gmail.com).
