@@ -1,12 +1,12 @@
 # Cuevas de San Marcos (Málaga) para BeamNG.drive
 
-[![Ver el vídeo en YouTube](img/video.jpg)](https://www.youtube.com/watch?v=_-M11hCrYx0)
+[![Ver el vídeo en YouTube](img/video.jpg)](https://www.youtube.com/watch?v=mvYECwE-MkU)
 
 **El pueblo, la sierra y la presa de Iznájar, para conducirlos.** El mapa es gratis; hace falta tener el juego.
 
 ### [Descargar la última versión](../../releases/latest)
 
-[Ver el vídeo](https://www.youtube.com/watch?v=_-M11hCrYx0) · [Comprar el juego en Steam](https://store.steampowered.com/app/284160/BeamNGdrive/) · [Cómo se instala](#cómo-se-instala) · [Cambios de cada versión](CHANGELOG.md) · [Hacer el mapa de tu pueblo](HACER_OTRO_PUEBLO.md)
+[Ver el vídeo](https://www.youtube.com/watch?v=mvYECwE-MkU) · [Comprar el juego en Steam](https://store.steampowered.com/app/284160/BeamNGdrive/) · [Cómo se instala](#cómo-se-instala) · [Cambios de cada versión](CHANGELOG.md) · [Hacer el mapa de tu pueblo](HACER_OTRO_PUEBLO.md)
 
 | | |
 |---|---|
@@ -18,12 +18,14 @@
 
 ## Qué trae
 
-- **5 x 5 km**: el pueblo entero, la carretera del pantano, la presa, el túnel y las pistas de la sierra.
+- **6 x 6 km**: el pueblo entero, la carretera del pantano, la presa, el túnel, las pistas de la sierra y los caminos de Cuevas Altas.
 - **Relieve real**, medido con láser desde el aire, con las cuestas y los muros en su sitio.
-- **Más de 140.000 árboles**, casi todos donde están de verdad.
-- **Unas 470 construcciones hechas a medida** y otras 2.000 con una fachada parecida a la real.
+- **Más de 400.000 árboles**, casi todos donde están de verdad.
+- **Unas 470 construcciones hechas a medida** y otras 3.000 con una fachada parecida a la real.
 - **18 puntos de salida**: el centro, la iglesia, el Coliseum, la presa, la sierra...
-- **Cinco carreras contrarreloj**, con tabla de mejores tiempos.
+- **19 carreras contrarreloj** por todo el mapa, con tabla de mejores tiempos.
+- **71 badenes, gomas y rejillas** puestos uno a uno.
+- **Luz de noche** en las farolas, los escaparates y las ventanas.
 - **Coches aparcados y tráfico**, que se ponen o se quitan.
 
 ![El pueblo entero con la última luz](img/atardecer.jpg)
@@ -32,7 +34,7 @@
 
 Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41.
 
-1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
+1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1,5 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
 2. Con el juego cerrado, pulsa `Windows + R`, pega esto y dale a Intro:
    ```
    %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods
@@ -55,12 +57,7 @@ El mapa tarda en cargar alrededor de minuto y medio, según el ordenador. Es nor
 ## Opciones y carreras
 
 - **Coches aparcados** (de serie, sí) y **Tráfico del pueblo** (de serie, no): se eligen en la pantalla de Conducción libre, antes de cargar el mapa.
-- **Carreras:** abre el mapa grande con la tecla `M`.
-  - De la presa al cementerio
-  - Del pueblo a la presa
-  - De la piscina a la sierra
-  - Vuelta al pueblo
-  - De la Yeguada al mirador y a la presa
+- **Carreras:** abre el mapa grande con la tecla `M`. Son 19: Presa – Cementerio, Pueblo – Presa, Piscina – Sierra, Vuelta al pueblo, Yeguada – Mirador – Presa, De norte a sur, La Isla, El Cerro, Las Pilas, La Ronda, Sierra sur, Los Cachorrales, Las Atraviesas, Camino de Rute, La Central, Orilla del pantano, Los Concejos, El Junquillo y Villanueva.
 - **Mejores tiempos:** en el menú radial, en «Cuevas: opciones y tiempos».
 
 ## ¿Has visto un fallo?
