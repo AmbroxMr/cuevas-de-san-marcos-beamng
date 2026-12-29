@@ -32,7 +32,7 @@
 
 ## Cómo se instala
 
-Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41.
+Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41. Se recomiendan 16 GB de RAM o más: usa unos 10 GB, y con 8 GB lo normal es que no llegue a cargar.
 
 1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1,5 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
 2. Con el juego cerrado, pulsa `Windows + R`, pega esto y dale a Intro:
@@ -42,7 +42,7 @@ Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https:
 3. Copia el zip en esa carpeta.
 4. Abre el juego, entra en **Conducción libre** y elige **Cuevas de San Marcos**.
 
-El mapa tarda en cargar alrededor de minuto y medio, según el ordenador. Es normal.
+**La primera vez tarda bastante más.** El juego tiene que preparar todos los modelos: unos 4 minutos en un PC muy rápido y más en otros. Parece que se ha quedado colgado, pero hay que dejarlo. Las siguientes veces tarda alrededor de minuto y medio, según el ordenador.
 
 **Para actualizar**, copia el zip nuevo encima del viejo. No dejes dos versiones a la vez en la carpeta.
 
@@ -51,7 +51,9 @@ El mapa tarda en cargar alrededor de minuto y medio, según el ordenador. Es nor
 ### Si algo no va
 
 - **No sale el mapa:** mira que el zip esté tal cual en `mods`, sin descomprimir, y que en el gestor de mods del juego esté activado.
-- **Se ve algo raro después de actualizar:** con el juego cerrado, borra la carpeta `temp`, que está al lado de `mods`. El juego la vuelve a crear.
+- **Se queda cargando:** si es la primera vez, dale tiempo; puede tardar varios minutos. Cierra otros programas para dejar memoria libre.
+- **El juego se cierra al cargar:** lo más probable es que falte memoria. Cierra otros programas, quita los coches aparcados y baja los gráficos.
+- **Se ve algo raro después de actualizar:** con el juego cerrado, borra la carpeta `temp`, que está al lado de `mods`. El juego la vuelve a crear, y esa carga será otra vez lenta.
 - **Va lento:** quita los coches aparcados y el tráfico, y baja los gráficos.
 
 ## Opciones y carreras
