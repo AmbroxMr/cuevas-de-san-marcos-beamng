@@ -62,6 +62,8 @@ Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https:
 - **Carreras:** abre el mapa grande con la tecla `M`. Son 19: Presa – Cementerio, Pueblo – Presa, Piscina – Sierra, Vuelta al pueblo, Yeguada – Mirador – Presa, De norte a sur, La Isla, El Cerro, Las Pilas, La Ronda, Sierra sur, Los Cachorrales, Las Atraviesas, Camino de Rute, La Central, Orilla del pantano, Los Concejos, El Junquillo y Villanueva.
 - **Mejores tiempos:** en el menú radial, en «Cuevas: opciones y tiempos».
 
+![Mapa con las 19 carreras](img/carreras_v0.4.jpg)
+
 ## ¿Has visto un fallo?
 
 Abre un aviso en la pestaña **Issues** diciendo la calle y qué está mal. Si mandas una foto, que la hayas hecho tú y que no salgan caras ni matrículas.
