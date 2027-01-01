@@ -29,6 +29,12 @@ Los cambios son respecto a la 0.4.
 - Los muros cortan el terreno en lugar de tener una rampa delante, y cada uno es de lo suyo: cal, hormigón, bloque, ladrillo o piedra.
 - Menos picos de tierra junto a las calles y cinco escaleras hechas de verdad.
 
+### Coches aparcados
+- La plaza de la calle Lucena con Grama tiene sus plazas pintadas enteras y los coches dentro.
+- Recolocados los coches de la plaza San José, la esquina de Triana con Magdalena, Juan Carlos I y la calle Málaga.
+- Los coches en batería van centrados entre sus rayas: calle Rute, San Marcos, la Constitución y otros sitios.
+- Quitado un coche que estorbaba en el cruce de la calle Lucena hacia el cementerio.
+
 ### La presa
 - El poblado a medida: la ermita, la residencia, las ocho viviendas y el almacén.
 - **Los siete desagües, cerrados** como en la foto aérea, con la roca del túnel, los helipuertos y el muro de la glorieta rehechos.
