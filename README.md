@@ -18,12 +18,12 @@
 
 ## Qué trae
 
-- **6 x 6 km**: el pueblo entero, la carretera del pantano, la presa, el túnel, las pistas de la sierra y los caminos de Cuevas Altas.
+- **10,75 x 6,1 km**: el pueblo entero, la carretera del pantano, la presa, el túnel, las pistas de la sierra y los caminos de Cuevas Altas. Por el oeste, Vadofresno, la Aldea del Pilar, la noria de la Aceña, el puente de hierro y las curvas de la A-7376.
 - **Relieve real**, medido con láser desde el aire, con las cuestas y los muros en su sitio.
-- **Más de 400.000 árboles**, casi todos donde están de verdad.
-- **Unas 470 construcciones hechas a medida** y otras 3.000 con una fachada parecida a la real.
-- **18 puntos de salida**: el centro, la iglesia, el Coliseum, la presa, la sierra...
-- **19 carreras contrarreloj** por todo el mapa, con tabla de mejores tiempos.
+- **Más de 750.000 árboles**, casi todos donde están de verdad.
+- **Unas 4.700 paredes con sus puertas y ventanas de verdad.** Las casas que no se han podido ver van con una puerta y una ventana sencillas.
+- **25 puntos de salida**: el centro, la iglesia, el Coliseum, la presa, la sierra, la noria...
+- **[30 carreras contrarreloj](#carreras)** por todo el mapa, con tabla de mejores tiempos.
 - **71 badenes, gomas y rejillas** puestos uno a uno.
 - **Luz de noche** en las farolas, los escaparates y las ventanas.
 - **Coches aparcados y tráfico**, que se ponen o se quitan.
@@ -32,9 +32,9 @@
 
 ## Cómo se instala
 
-Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41. Se recomiendan 16 GB de RAM o más: usa unos 10 GB, y con 8 GB lo normal es que no llegue a cargar.
+Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https://store.steampowered.com/app/284160/BeamNGdrive/). El mapa está probado con la versión 0.41. Se recomiendan 16 GB de RAM o más: llega a unos 12 GB mientras carga, y con 8 GB lo normal es que no llegue a cargar.
 
-1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1,5 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
+1. Descarga `cuevas_de_san_marcos.zip` desde [la última versión](../../releases/latest). Pesa alrededor de 1,8 GB. **No lo descomprimas.** No bajes los que ponen «Source code»: esos no son el mapa.
 2. Con el juego cerrado, pulsa `Windows + R`, pega esto y dale a Intro:
    ```
    %LOCALAPPDATA%\BeamNG\BeamNG.drive\current\mods
@@ -42,7 +42,7 @@ Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https:
 3. Copia el zip en esa carpeta.
 4. Abre el juego, entra en **Conducción libre** y elige **Cuevas de San Marcos**.
 
-**La primera vez tarda bastante más.** El juego tiene que preparar todos los modelos: unos 4 minutos en un PC muy rápido y más en otros. Parece que se ha quedado colgado, pero hay que dejarlo. Las siguientes veces tarda alrededor de minuto y medio, según el ordenador.
+**Tarda en cargar.** Alrededor de un minuto en un PC muy rápido, y más en otros. Puede parecer que se ha quedado colgado, pero hay que dejarlo.
 
 **Para actualizar**, copia el zip nuevo encima del viejo. No dejes dos versiones a la vez en la carpeta.
 
@@ -51,18 +51,29 @@ Hace falta tener BeamNG.drive en un PC. Es de pago y se compra en [Steam](https:
 ### Si algo no va
 
 - **No sale el mapa:** mira que el zip esté tal cual en `mods`, sin descomprimir, y que en el gestor de mods del juego esté activado.
-- **Se queda cargando:** si es la primera vez, dale tiempo; puede tardar varios minutos. Cierra otros programas para dejar memoria libre.
+- **Se queda cargando:** dale tiempo; puede tardar varios minutos. Cierra otros programas para dejar memoria libre.
 - **El juego se cierra al cargar:** lo más probable es que falte memoria. Cierra otros programas, quita los coches aparcados y baja los gráficos.
-- **Se ve algo raro después de actualizar:** con el juego cerrado, borra la carpeta `temp`, que está al lado de `mods`. El juego la vuelve a crear, y esa carga será otra vez lenta.
+- **Se ve algo raro después de actualizar:** con el juego cerrado, borra la carpeta `temp`, que está al lado de `mods`. El juego la vuelve a crear.
 - **Va lento:** quita los coches aparcados y el tráfico, y baja los gráficos.
 
-## Opciones y carreras
+## Opciones
 
 - **Coches aparcados** (de serie, sí) y **Tráfico del pueblo** (de serie, no): se eligen en la pantalla de Conducción libre, antes de cargar el mapa.
-- **Carreras:** abre el mapa grande con la tecla `M`. Son 19: Presa – Cementerio, Pueblo – Presa, Piscina – Sierra, Vuelta al pueblo, Yeguada – Mirador – Presa, De norte a sur, La Isla, El Cerro, Las Pilas, La Ronda, Sierra sur, Los Cachorrales, Las Atraviesas, Camino de Rute, La Central, Orilla del pantano, Los Concejos, El Junquillo y Villanueva.
-- **Mejores tiempos:** en el menú radial, en «Cuevas: opciones y tiempos».
 
-![Mapa con las 19 carreras](img/carreras_v0.4.jpg)
+## Carreras
+
+Son 30, todas contrarreloj. Para correrlas, abre el mapa grande con la tecla `M` y elige una.
+
+[![](img/carreras_v0.5.jpg)](img/carreras_v0.5.jpg)
+
+Foto aérea: PNOA, IGN, CC BY 4.0
+
+- **Por el pueblo:** Vuelta al pueblo, La Ronda, San Marcos, Miguel León, El Martillo y Armiñán.
+- **Por carretera:** Presa – Cementerio, Pueblo – Presa, De norte a sur, De oeste a este, El Pilar – Pueblo, Las Curvas, La Isla y La Central.
+- **De tierra:** Piscina – Sierra, Las Pilas, Sierra sur, Los Cachorrales, El Cerro, Camino de Rute, Orilla del pantano, Los Concejos, Villanueva, La Noria y La Vega.
+- **De asfalto y tierra:** Yeguada – Mirador – Presa, Las Atraviesas, El Junquillo, Vadofresno y El mapa entero, que mide 19 km.
+
+Tus mejores tiempos están en el menú radial, en «Cuevas: opciones y tiempos».
 
 ## ¿Has visto un fallo?
 

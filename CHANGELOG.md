@@ -1,5 +1,48 @@
 # Cambios de cada versión
 
+## 0.5 (1-1-2027)
+
+Los cambios son respecto a la 0.4.
+
+| | 0.4 | 0.5 |
+|---|---|---|
+| Tamaño del mapa | 6 x 6 km | 10,75 x 6,1 km |
+| Carreras | 19 | 30 |
+| Puntos de salida | 18 | 25 |
+| Kilómetros de calles, carreteras y caminos | 142 | 222 |
+| Árboles | 422.000 | 765.000 |
+| Primera carga, en el mismo ordenador | 3 min 20 s | 1 min |
+
+![Mapa de calidad, 0.4 contra 0.5](img/mapa_de_calidad_v0.5.jpg)
+
+*Arriba, la 0.4; en medio, la 0.5; abajo, lo que cambia (azul, mejor; amarillo, nuevo).* El pueblo sube de 77 a 79 sobre 100, y el mapa entero, de 87 a 89. La forma de puntuar es nueva y más exigente con lo que no está comprobado, así que estas notas no se comparan con las publicadas antes. Foto aérea: PNOA, IGN, CC BY 4.0.
+
+### El mapa crece por el oeste
+- Vadofresno, la Aldea del Pilar, la noria de la Aceña, el puente de hierro sobre el Genil y las curvas de la A-7376.
+
+### El pueblo
+- **Sin fachadas inventadas:** lo que no se ha podido ver va liso o con una puerta y una ventana sencillas.
+- Unas 340 paredes más con sus puertas y ventanas de verdad.
+- 176 cobertizos, naves y porches que faltaban, la almazara a medida y el tejado del Museo del Juguete.
+
+### Muros, aceras y escaleras
+- Los muros cortan el terreno en lugar de tener una rampa delante, y cada uno es de lo suyo: cal, hormigón, bloque, ladrillo o piedra.
+- Menos picos de tierra junto a las calles y cinco escaleras hechas de verdad.
+
+### La presa
+- El poblado a medida: la ermita, la residencia, las ocho viviendas y el almacén.
+- **Los siete desagües, cerrados** como en la foto aérea, con la roca del túnel, los helipuertos y el muro de la glorieta rehechos.
+
+### Carreras
+- Once nuevas, desde circuitos cortos por el centro hasta una de 19 km que cruza el mapa entero.
+
+### Lo que falta por mejorar
+- Cuatro de cada diez paredes que se ven desde una calle o un camino siguen lisas o sencillas, sobre todo en el campo.
+- El aspecto de casi todos los cobertizos nuevos es supuesto; la forma sí está medida.
+- Los tiempos de las estrellas son calculados: nadie los ha corrido a mano.
+- Alguna vez el juego da un error al salir del todo, con la partida ya cerrada. No se pierde nada.
+- El tráfico todavía roza en alguna esquina estrecha.
+
 ## 0.4 (28-12-2026)
 
 Los cambios son respecto a la 0.3.
