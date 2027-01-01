@@ -1,12 +1,12 @@
 # Cuevas de San Marcos (Málaga) para BeamNG.drive
 
-[![Ver el vídeo en YouTube](img/video.jpg)](https://www.youtube.com/watch?v=mvYECwE-MkU)
+[![Ver el vídeo en YouTube](img/video_v0.5.jpg)](https://www.youtube.com/watch?v=noY6gzkmyL4)
 
 **El pueblo, la sierra y la presa de Iznájar, para conducirlos.** El mapa es gratis; hace falta tener el juego.
 
 ### [Descargar la última versión](../../releases/latest)
 
-[Ver el vídeo](https://www.youtube.com/watch?v=mvYECwE-MkU) · [Comprar el juego en Steam](https://store.steampowered.com/app/284160/BeamNGdrive/) · [Cómo se instala](#cómo-se-instala) · [Cambios de cada versión](CHANGELOG.md) · [Hacer el mapa de tu pueblo](HACER_OTRO_PUEBLO.md)
+[Ver el vídeo](https://www.youtube.com/watch?v=noY6gzkmyL4) · [Comprar el juego en Steam](https://store.steampowered.com/app/284160/BeamNGdrive/) · [Cómo se instala](#cómo-se-instala) · [Cambios de cada versión](CHANGELOG.md) · [Hacer el mapa de tu pueblo](HACER_OTRO_PUEBLO.md)
 
 | | |
 |---|---|
